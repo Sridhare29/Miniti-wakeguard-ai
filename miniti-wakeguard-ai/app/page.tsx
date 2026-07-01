@@ -1,11 +1,8 @@
-import React from 'react'
-
-function page() {
+export default function Home() {
   return (
     <div>
-      <h1>Hello allaram</h1>
+      <h1>WakeGuard AI Alarm</h1>
+      <p>Welcome to the AI Alarm App 🚀</p>
     </div>
-  )
+  );
 }
-
-export default page
